@@ -2,7 +2,7 @@
 
 # Índice
 
-- [Introducción](./Introducción)
+**[Introducción](./Introducción)**
 - [Propuesta Inicial](./Propuesta-Inicial)
 - [Metodología de desarrollo](./Metodología-de-desarrollo)
 - [Product backlog](./Product-backlog)
