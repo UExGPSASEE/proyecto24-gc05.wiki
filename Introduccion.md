@@ -4,12 +4,12 @@ Somos [GuadianaCode](https://campusvirtual.unex.es), una empresa de Cáceres esp
 
 ## **Definición del equipo de trabajo.**
 
-| Nombre                    | Rol                 | Coste/Hora      |
-|---------------------------|---------------------|-----------------|
-| Raúl Martín-Romo Sánchez   | Product Owner       | 65 €/hora       |
-| Pedro Moreno Calderón      | Scrum Máster        | 55 €/hora       |
-| Alejandro Barrena Millán   | Programador Senior  | 60 €/hora       |
-| Pablo Natera Muñoz         | Programador Junior  | 30 €/hora       |
+| Nombre                    | Rol                 |
+|---------------------------|---------------------|
+| Raúl Martín-Romo Sánchez   | Product Owner       |
+| Pedro Moreno Calderón      | Scrum Máster        |
+| Alejandro Barrena Millán   | Programador Senior  |
+| Pablo Natera Muñoz         | Programador Junior  |
 
 
 # **Definición de la idea o producto a desarrollar.**
