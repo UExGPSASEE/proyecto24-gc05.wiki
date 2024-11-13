@@ -1,7 +1,7 @@
 ---
 
 **Proyecto**  
-Gestión de Proyectos Software & Arquitecturas Software para Entornos Empresariales - Grupo GD06
+Gestión de Proyectos Software & Arquitecturas Software para Entornos Empresariales - Grupo GD05
 
 **Integrantes del Grupo:**  
 - **Alejandor Barrena Millan**  
