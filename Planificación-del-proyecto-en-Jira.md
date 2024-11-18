@@ -44,4 +44,4 @@ Jira se integra fácilmente con otras herramientas populares como:
 Si buscas una herramienta robusta y flexible que pueda adaptarse a diferentes proyectos y crecer con tu equipo, Jira es una gran opción.
 ---
 
-![imagen](https://github.com/user-attachments/assets/227d79d2-567b-4c92-bff9-7ef1858c61cb)
+
