@@ -173,3 +173,63 @@
 
 ### 🤔 Decisiones
 - No ha habido toma de decisiones. Se continua con el trabajo.
+
+---
+
+## 🤝 Reunión 6
+
+### 📅 Fecha
+- 13 noviembre 2024
+
+### ⏱️ Duración
+- 80 min
+
+### 👥 Participantes
+- 👨‍🏫 Javier Berrocal (10 min)
+- 👨‍💻 Pablo Natera
+- 👨‍💻 Pedro Moreno
+- 👨‍💻 Raul Martin-Romo
+- 👨‍💻 Alejandro Barrena
+
+### 🎯 Objetivos
+- Resolver dudas para avanzar en el proyecto.
+
+### 💬 Temas de debate
+-  Aclarar dudas de Jira, ProjectLibre y GitHub.
+
+### 📋 Elementos de acción
+-  Ajuste de hroas de trabajo en ProjectLibre y Jira.
+-  Añadir subtareas en JIRA.
+
+### 🤔 Decisiones
+- No ha habido toma de decisiones. Se continua con el trabajo.
+
+---
+
+## 🤝 Reunión 7
+
+### 📅 Fecha
+- 20 noviembre 2024
+
+### ⏱️ Duración
+- 95 min
+
+### 👥 Participantes
+- 👨‍🏫 Javier Berrocal (15 min)
+- 👨‍💻 Pablo Natera
+- 👨‍💻 Pedro Moreno
+- 👨‍💻 Raul Martin-Romo
+- 👨‍💻 Alejandro Barrena
+
+### 🎯 Objetivos
+- Resolver dudas para finalizar el proyecto.
+
+### 💬 Temas de debate
+-  Aclarar dudas de Jira y GitHub (flujo de trabajo).
+
+### 📋 Elementos de acción
+-  Avanzar en la documentación.
+-  Corrección del flujo de trabajo.
+
+### 🤔 Decisiones
+- No ha habido toma de decisiones. Se continua con el trabajo. 
