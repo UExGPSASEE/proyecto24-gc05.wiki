@@ -217,8 +217,16 @@ En esta sección, definimos los requisitos funcionales y no funcionales del proy
 
 
 
-## **Podemos observar mejor la relación entre los requisitos mediante los siguientes [diagramas de clases]((https://github.com/user-attachments/assets/e0e93266-ecfd-413c-937b-568dc1d43637)) y [casos de usos]((https://github.com/user-attachments/assets/4c6126eb-8aee-41c6-8046-f0ce872293fa)).** ##
+## **Podemos observar mejor la relación entre los requisitos mediante los siguientes diagramas de clases y casos de usos**
+**Diagrama de clases**
 
+![DiagramaDeClases](https://github.com/user-attachments/assets/78bfe08b-bd58-4c76-8f5d-903c9e37ea5b)
+
+**Casos de uso**
+
+![CasosDeUso](https://github.com/user-attachments/assets/35848feb-ee6b-44ad-8018-ec26fb506dda)
+
+## **Podemos observar mejor la relación entre los requisitos mediante los siguientes [diagramas de clases]((https://github.com/user-attachments/assets/78bfe08b-bd58-4c76-8f5d-903c9e37ea5b)) y [casos de usos]((https://github.com/user-attachments/assets/35848feb-ee6b-44ad-8018-ec26fb506dda)).**
 
 # **Priorización y estimación de los requisitos**
 
