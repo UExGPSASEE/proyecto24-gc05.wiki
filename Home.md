@@ -1,6 +1,6 @@
 ¡Bienvenido a la Wiki de nuestro proyecto del grupo GD05 de Gestión de Proyectos de Software! Aquí encontrarás información clave sobre nuestro proyecto
 
-
+## [Acuerdos iniciales](./Acuerdos-iniciales)
 ## [Introducción](./Introducción)
 ## [Propuesta Inicial](./Propuesta-Inicial)
 ## [Metodología de desarrollo](./Metodología-de-desarrollo)
