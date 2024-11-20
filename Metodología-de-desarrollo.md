@@ -104,9 +104,6 @@ Esta adaptación de Scrum está alineada con la naturaleza ágil del proyecto y 
 | **Total/Sprint 5 días** |  |                  |                 |                 | **44**                       |
 | **Total/Sprint 5 días con 70% de productividad** |||            |                 | **30,8**                     |
 
-Estudios afirman que las personas no son productivas el 100% de su tiempo trabajando sino que aproximadamente son productivas aproximadamente un 80% de su tiempo de trabajo. A ese 80% es importante sumarle los posiblesEstudios sugieren que las personas suelen ser productivas solo el 80% de su tiempo de trabajo, ya que es poco realista mantener un enfoque constante durante toda la jornada laboral. Este tiempo restante suele dedicarse a pausas, distracciones o tareas menores, lo que no necesariamente es negativo, ya que el cerebro requiere descansos para evitar la fatiga y mantener la eficiencia. La productividad también depende de factores como el tipo de tarea, el entorno y la motivación. Por tanto, gestionar bien los tiempos de descanso puede mejorar la calidad del trabajo, incluso si no se es productivo todo el tiempo.
-
-A este 80% de productividad hay que restarle los problemas imprevistos que puedan surgir durante el proyecto, los cuales pueden ocupar aproximadamente un 10% del tiempo. Esto reduce el tiempo productivo real a un 70%, ya que parte del trabajo deberá dedicarse a solucionar estos contratiempos, afectando la eficiencia en el desarrollo del proyecto.
 
 - **Horas por día**: Este apartado refleja el total de horas disponibles por día que cada miembro tiene para todo lo relacionado con la universidad, incluyendo clases, proyectos y trabajos. Es la cantidad total de tiempo diaria asignada a actividades académicas.
 
@@ -118,6 +115,13 @@ A este 80% de productividad hay que restarle los problemas imprevistos que pueda
 
 - **Horas - Esfuerzo Disponibles**: Finalmente, esta columna muestra las horas de esfuerzo reales que cada miembro tiene disponibles para el trabajo del proyecto, calculado como el tiempo restante después de descontar las horas de estudio, tiempo personal y la actividad Scrum de las horas totales disponibles por día.
 
-Estas horas se suman para obtener el total de horas disponibles por día, y posteriormente se multiplica para calcular el total de horas disponibles durante el Sprint de 10 días.s
+Estas horas se suman para obtener el total de horas disponibles por día, y posteriormente se multiplica para calcular el total de horas disponibles durante el Sprint de 5 días.
 
+## **¿Por qué determinamos el tiempo efectivo de la Sprint como el 70%?**
 
+Estudios afirman que las personas no son productivas el 100% de su tiempo trabajando sino que aproximadamente son productivas aproximadamente un 80% de su tiempo de trabajo. 
+
+A este 80% de productividad hay que restarle los problemas imprevistos que puedan surgir durante el proyecto, los cuales pueden ocupar aproximadamente un 10% del tiempo. Esto reduce el tiempo productivo real a un 70%, ya que parte del trabajo deberá dedicarse a solucionar estos contratiempos, afectando la eficiencia en el desarrollo del proyecto.
+
+## **Tiempo total para el desarrollo**
+Podemos finalmente concluir, que el total de horas disponibles para el proyecto será de 123,2 horas, resultantes de 4 semanas de trabajo con 30,8 horas efectivas cada una.
