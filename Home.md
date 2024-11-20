@@ -6,7 +6,7 @@
 ## [Metodología de desarrollo](./Metodología-de-desarrollo)
 ## [Product backlog](./Product-backlog)
 ## [Planificación general del proyecto](./Planificación-general-del-proyecto)
-## [Planificación del proyecto en ProjectLibre](./Planificación-del-proyecto-en-ProjectLibre)
+## [Justificación del proyecto](./Planificación-del-proyecto-en-ProjectLibre)
 ## [Planificación del proyecto en Jira](./Planificación-del-proyecto-en-Jira)
 ## [Informe GIT e Integración Continua](./Informe-GIT-e-Integración-Continua)
 ## [Diseño de la interfaz de usuario](./Diseño-de-la-interfaz-de-usuario)
