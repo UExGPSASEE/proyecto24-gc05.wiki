@@ -74,7 +74,7 @@ En esta sección, definimos los requisitos funcionales y no funcionales del proy
 | RF11    |Modo de Visualización Compartida 👥    | - Reproduccion simultanea entre usuarios. |
 
 
-# **Requisitos para una Aplicación Tipo Netflix**
+# **Requisitos granulados**
 
 
 1. **Iniciar Sesión** 🔑  
@@ -216,6 +216,10 @@ En esta sección, definimos los requisitos funcionales y no funcionales del proy
     Las recomendaciones dependen del contenido mostrado en la página principal, ya que las recomendaciones se basan en ese contenido visible.
 
 
+
+## **Podemos observar mejor la relación entre los requisitos mediante los siguientes [diagramas de clases](ClaseUML.png) y [casos de usos](CasosUso.png).** ##
+
+
 # **Priorización y estimación de los requisitos**
 
 ## **Criterios de prioridad**
@@ -266,27 +270,27 @@ En esta sección, definimos los requisitos funcionales y no funcionales del proy
    - **Prioridad**: Should
      - Este panel es importante para la gestión del contenido, pero puede ser postergado si se cuenta con contenido inicial pre-cargado. El esfuerzo es considerable debido a la gestión de licencias y actualizaciones.
 
-## Prioridad y esfuerzo resumidos en una tabla:
+## Resumen de los requisitos granulados:
 | Requisito                                    | Prioridad | Esfuerzo (horas) |
 |----------------------------------------------|-----------|-------------------|
-| Iniciar Sesión 🔑                             | Must      | 7                 |
-| Cerrar Sesión 🚪                              | Must      | 8                 |
-| Registrarse 📝                               | Must      | 8                 |
-| Crear Perfil 👤                               | Must      | 4                 |
+| Iniciar Sesión 🔑                             | Must      | 8                 |
+| Cerrar Sesión 🚪                              | Must      | 6                 |
+| Registrarse 📝                              | Must      | 10,5                 |
+| Crear Perfil 👤                               | Must      | 8                 |
 | Modificar Perfil ✏️                           | Should    | 4                 |
-| Eliminar Perfil 🗑️                            | Must      | 5                 |
-| Búsqueda de contenido por nombre 🔍           | Must      | 6                 |
+| Eliminar Perfil 🗑️                            | Must      | 4                 |
+| Búsqueda de contenido por nombre 🔍           | Must      | 5                 |
 | Búsqueda de contenido por filtros 🎛️          | Should    | 7                 |
-| Mostrar contenido en la página principal 🏠   | Must      | 8                 |
-| Generar recomendaciones 🤖                    | Could     | 7                 |
-| Reproductor multimedia 🎥                     | Must      | 12                |
-| Creador de listas de contenido 📋             | Should    | 8                 |
+| Mostrar contenido en la página principal 🏠   | Must      | 11                 |
+| Generar recomendaciones 🤖                    | Could     | 6                 |
+| Reproductor multimedia 🎥                     | Must      | 10                |
+| Creador de listas de contenido 📋             | Should    | 5                 |
 | Botón de compartir 🔗                         | Could     | 5                 |
-| Añadir contenido ➕                           | Must      | 6                 |
-| Eliminar contenido ➖                         | Must      | 5                 |
+| Añadir contenido ➕                           | Must      | 8                 |
+| Eliminar contenido ➖                         | Must      | 4                 |
 | Consultar estadísticas de contenido 📊        | Could     | 6                 |
-| Dar de baja usuario 🚫                        | Could     | 6                 |
-| Crear listas de contenido destacado 🌟        | Could     | 6                 |
+| Dar de baja usuario 🚫                        | Could     | 4                 |
+| Crear listas de contenido destacado 🌟        | Could     | 2                 |
 | Acceso a Perfiles de Usuarios 🔍              | Could    | 8                 |
 | Visualización de Películas Favoritas 🎬       | Could    | 6                 |
 | Historial de Visualización 📅                 | Could    | 4                 |
@@ -301,7 +305,7 @@ En esta sección, definimos los requisitos funcionales y no funcionales del proy
 ## Estrategia de implementación:
 
 ### Primera fase (MVP - Producto mínimo viable):
-- **Must**: Registro y autenticación, gestión de perfiles, navegación por catálogo, reproducción de contenido.
+- **Must**: Registro y autenticación, gestión de perfiles, navegación por catálogo y reproductor multimedia.
   - Estas funciones básicas son necesarias para que el sistema funcione y los usuarios puedan interactuar con el contenido.
 
 ### Segunda fase (Mejora y optimización):
@@ -309,6 +313,6 @@ En esta sección, definimos los requisitos funcionales y no funcionales del proy
   - Mejoran la experiencia del usuario y permiten a los proveedores gestionar contenido. Se puede implementar después del lanzamiento inicial.
 
 ### Tercera fase (Funciones adicionales):
-- **Could**: Creación de listas de favoritos, compartir contenido.
+- **Could**: Creación de listas de favoritos y compartir contenido.
   - Aportan valor adicional y engagement, pero no son necesarias para el lanzamiento inicial.
 
