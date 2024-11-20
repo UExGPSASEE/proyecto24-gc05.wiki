@@ -167,19 +167,19 @@ Ahora procederemos a verificar que, de manera individual, nadie sobrepase el lí
 
 **Pedro:**
 
-![Histograma de Pedro sobre el Sprint 1](P_SPR1.jpg)
+![P_SPR1](https://github.com/user-attachments/assets/5afbce3c-69ec-48e9-b584-08c5438ae1a4)
 
 **Pablo:**
 
-![Histograma de Pablo sobre el Sprint 1](Pa_SPR1.jpg)
+![Pa_SPR1](https://github.com/user-attachments/assets/d8be6011-f443-4517-9d8f-8047fbd8d2e2)
 
 **Raúl:**
 
-![Histograma de Rául sobre el Sprint 1](R_SPR1.jpg)
+![R_SPR1](https://github.com/user-attachments/assets/dac44db5-3ff8-4466-acaf-53501aa1918d)
 
 **Alejandro:**
 
-![Histograma de Alejandro sobre el Sprint 1](A_SPR1.jpg)
+![R_SPR1](https://github.com/user-attachments/assets/8050be60-db75-4a9c-884d-7b663f5f79ec)
 
 **IMPORTANTE.** El contorno negro delimita el 70% del tiempo total de la jornada.
 
@@ -281,19 +281,19 @@ Ahora procederemos a verificar que, de manera individual, nadie sobrepase el lí
 
 **Pedro:**
 
-![Histograma de Pedro sobre el Sprint 1](P_SPR2.jpg)
+![P_SPR2](https://github.com/user-attachments/assets/8df0a63f-f15c-41dc-a8f5-bcaf4d5e5ff9)
 
 **Pablo:**
 
-![Histograma de Pablo sobre el Sprint 1](Pa_SPR2.jpg)
+![Pa_SPR2](https://github.com/user-attachments/assets/5f53c5fd-3f21-4bd5-b546-af2620710528)
 
 **Raúl:**
 
-![Histograma de Rául sobre el Sprint 1](R_SPR2.jpg)
+![R_SPR2](https://github.com/user-attachments/assets/f5b7e59c-323c-42d0-9c52-6dd3531df72d)
 
 **Alejandro:**
 
-![Histograma de Alejandro sobre el Sprint 1](A_SPR2.jpg)
+![A_SPR2](https://github.com/user-attachments/assets/e4448d03-cc00-4ff2-9653-4325937bb2af)
 
 **IMPORTANTE.** El contorno negro delimita el 70% del tiempo total de la jornada.
 
@@ -396,19 +396,19 @@ Ahora procederemos a verificar que, de manera individual, nadie sobrepase el lí
 
 **Pedro:**
 
-![Histograma de Pedro sobre el Sprint 1](P_SPR3.jpg)
+![P_SPR3](https://github.com/user-attachments/assets/6865caad-73f7-417b-b193-4fadbeb069f7)
 
 **Pablo:**
 
-![Histograma de Pablo sobre el Sprint 1](Pa_SPR3.jpg)
+![Pa_SPR3](https://github.com/user-attachments/assets/b21eee9c-f347-4a93-817e-6b9dbc89ba58)
 
 **Raúl:**
 
-![Histograma de Rául sobre el Sprint 1](R_SPR3.jpg)
+![R_SPR3](https://github.com/user-attachments/assets/8838d2e5-29a3-4c07-849f-6c8fa8dcccfd)
 
 **Alejandro:**
 
-![Histograma de Alejandro sobre el Sprint 1](A_SPR3.jpg)
+![A_SPR3](https://github.com/user-attachments/assets/28bb5c0e-eefd-4b6c-8aad-00f355978a32)
 
 **IMPORTANTE.** El contorno negro delimita el 70% del tiempo total de la jornada.
 
@@ -506,18 +506,18 @@ Ahora procederemos a verificar que, de manera individual, nadie sobrepase el lí
 
 **Pedro:**
 
-![Histograma de Pedro sobre el Sprint 1](P_SPR4.jpg)
+![P_SPR4](https://github.com/user-attachments/assets/cebae806-e7d8-434f-b599-e0bd791dce0d)
 
 **Pablo:**
 
-![Histograma de Pablo sobre el Sprint 1](Pa_SPR4.jpg)
+![Pa_SPR4](https://github.com/user-attachments/assets/36200bca-9bc9-40ff-abab-6dc86168e4e6)
 
 **Raúl:**
 
-![Histograma de Rául sobre el Sprint 1](R_SPR4.jpg)
+![R_SPR4](https://github.com/user-attachments/assets/ff2ea651-2566-4047-a9e6-ca48781b6d57)
 
 **Alejandro:**
 
-![Histograma de Alejandro sobre el Sprint 1](A_SPR4.jpg)
+![A_SPR4](https://github.com/user-attachments/assets/7fb86a1e-cf38-43b1-8f02-a738f07e2927)
 
 **IMPORTANTE.** El contorno negro delimita el 70% del tiempo total de la jornada.
