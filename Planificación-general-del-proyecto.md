@@ -7,7 +7,7 @@ Estudios sugieren que las personas suelen ser productivas solo el 80% de su tiem
 
 El total de horas que ocupa completar todos los requisitos, sumado a las respectivas tareas de gestion de cada aprendizaje, así como el aprendizaje de las distintas herramientas necesarias para el desarrollo son 114.25 (se excluye el tiempo relativo al Project Grooming dado que se realiza con anterioridad al inicio de los Sprints) horas. Siendo 123,2 horas de tiempo real para completar la aplicación web un tiempo mayor a las 114.25 horas estimadas para completarlo, por lo que podemos determinar que el proyecto es viable.
 
-##**Coste del proyecto**
+##Coste del proyecto
 
 Para calcular el costo del proyecto, es fundamental considerar el salario por hora de cada empleado y multiplicarlo por la cantidad total de horas trabajadas por cada uno a lo largo del proyecto. Esto nos dará el coste individual de cada empleado. Luego, sumando los costes individuales, obtendremos el coste total del proyecto. En la tabla que se presenta a continuación, se detallan todos estos datos: el salario por hora de cada empleado, las horas totales trabajadas por cada uno, el coste individual de cada empleado, y finalmente, el coste total del proyecto.
 
