@@ -528,7 +528,3 @@ Dado que no se dispone de todo el tiempo posible para cumplir todos los requisit
 Se puede revisar una descripcion de los distintos requisitos descartados 
 [aquí](./2.%20Definicion%20de%20Requisitos.md#Requisitos-para-una-Aplicación-Tipo-Netflix)
 
-
-
-
-### **Prioridad "Could" (opcional, si el tiempo lo permite)**
