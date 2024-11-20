@@ -34,9 +34,6 @@ Scrum organiza varias reuniones que marcan el ritmo del trabajo y aseguran la tr
 - **Sprint Review**: Al finalizar cada Sprint, el equipo se reúne para revisar el Incremento desarrollado y realizar ajustes en el Backlog si es necesario.
 - **Sprint Retrospective**: Es una reunión de reflexión que ocurre al final de cada Sprint, donde el equipo analiza su desempeño y propone mejoras en el proceso de trabajo.
 
-<br>
-<br>
-
 # Justificación de la elección de la metodología de desarrollo
 
 Como se ha mencionado previamente, hemos optado por la metodología Scrum como el enfoque principal para gestionar nuestro proyecto. Consideramos que esta es la mejor opción para nuestro contexto académico debido a varias razones importantes:
