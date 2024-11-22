@@ -5,7 +5,7 @@ Dentro del repositorio de GitHub contamos con varias ramas:
 
 2. **Develop:** Subrama de **main** en la que se van haciendo commit/push de cada **historia de usuario** finalizada antes de pasar a la siguiente usando **merge**
 
-3, **Historias de usuario:** Cada hisotira de usuario se corresponde a una rama distinta (todas subrramas de **develop**) y en ella se implementarán las subtareas de esa **HU**.
+3. **Historias de usuario:** Cada hisotira de usuario se corresponde a una rama distinta (todas subrramas de **develop**) y en ella se implementarán las subtareas de esa **HU**.
 
 ## Proceso seguido
 Para cada sprint, una vez se ha lelvado a cabo la reunión de **Sprint grooming** y **Sprint planning** en las que se han definido las subtareas y se han asignado a los recuersos (desarrolladores) es posible empezar la implementación.
