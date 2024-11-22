@@ -124,4 +124,4 @@ Una vez explicado esto ya es posible definir cada una de las historias de usuari
 
 Al final se cuenta con un cronograma en el que se pueden observar las ditintas **épicas** y las **historias de usuario** que las componen así como su diración a lo largo del proyecto en los diferentes Sprints.
 
-![imagen](https://github.com/user-attachments/assets/50b256e9-ee06-4277-9088-a43d40e19a35)
+![imagen](https://github.com/user-attachments/assets/fcea73cc-32d4-420b-876e-4f63bb3b81d0)
