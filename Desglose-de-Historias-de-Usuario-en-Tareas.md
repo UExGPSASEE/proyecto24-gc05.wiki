@@ -1,5 +1,3 @@
-# Desglose de Historias de Usuario en Tareas 
-
 ## ¿Por qué dividir en subtareas?
  
 Previamente, se han desarrollado todas **las Historias de Usuario (HU)** previstas para su implementación y se ha asignado cada una al sprint correspondiente. El siguiente paso es dividir las **Historias de Usuario** en tareas específicas. Esta subdivisión permite asignar responsabilidades individuales a diferentes integrantes del equipo, asegurando que cada tarea tenga un encargado dedicado a completarla. Dividir una **HU** en tareas es esencial, ya que facilita la colaboración cuando una HU requiere la participación de varias personas, optimizando así la secuencia y la eficiencia del trabajo. 
