@@ -9,6 +9,6 @@
 ## [Justificación del proyecto](./Justificación-del-proyecto)
 ## [Planificación del proyecto en Jira](./Planificación-del-proyecto-en-Jira)
 ## [Informe GIT e Integración Continua](./Informe-GIT-e-Integración-Continua)
-## [Diseño de la interfaz de usuario](./Diseño-de-la-interfaz-de-usuario)
+## [Desglose de Historias de Usuario en Tareas ](./Desglose-de-Historias-de-Usuario-en-Tareas )
 ## [Actas de reuniones](./Actas-de-reuniones)
 ## [ASEE Memoria Final](./ASEE-Memoria-Final)
