@@ -1,5 +1,7 @@
 # 📝 Actas de Reuniones - Proyecto StreamEX
 
+**Aclaración:** la duración de la reuniones es acorde a la duración de las reuniones del equipo, dentro de ese tiempo se especifica el tiempo reunido con el profesor de la asignatura.
+
 ## 🤝 Reunión 1 
 
 ### 📅 Fecha
@@ -212,10 +214,10 @@
 - 20 noviembre 2024
 
 ### ⏱️ Duración
-- 95 min
+- 80 min
 
 ### 👥 Participantes
-- 👨‍🏫 Javier Berrocal (15 min)
+- 👨‍🏫 Javier Romero Álvarez (10 min)
 - 👨‍💻 Pablo Natera
 - 👨‍💻 Pedro Moreno
 - 👨‍💻 Raul Martin-Romo
@@ -233,3 +235,32 @@
 
 ### 🤔 Decisiones
 - No ha habido toma de decisiones. Se continua con el trabajo. 
+
+---
+
+## 🤝 Reunión 8
+
+### 📅 Fecha
+- 22 noviembre 2024
+
+### ⏱️ Duración
+- 10 min
+
+### 👥 Participantes
+- 👨‍🏫 Javier Berrocal (10 min)
+- 👨‍💻 Pedro Moreno
+- 👨‍💻 Raul Martin-Romo
+
+### 🎯 Objetivos
+- Resolver dudas para finalizar el proyecto.
+
+### 💬 Temas de debate
+-  Aclarar dudas de Jira y GitHub por si hay que hacer algun cambio.
+
+### 📋 Elementos de acción
+-  Configurar GitHub Actions.
+-  Corregir commits de GitHub.
+-  Finalizar documentación.
+
+### 🤔 Decisiones
+- Una vez aclaradas las dudas se decide continuar con el plan establecido.
