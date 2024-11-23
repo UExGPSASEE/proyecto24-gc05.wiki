@@ -72,7 +72,7 @@ Comencemos ahora a detallar la planficación de cada Sprint.
      | Alejandro      | 0,125 horas        |
      | Raúl           | 0,125 horas         |
 
-3. ### **HU1. Registrarse 📝**  
+3. ### **HU1. Sistema de registro 📝**  
    - **Prioridad:** Must
    - **Tiempo estimado**: 10,5 horas.
    - **Comienzo:** 21/10/24 17:15
