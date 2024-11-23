@@ -49,3 +49,5 @@ Además de las metodologías mencionadas, también se ha implementado la prácti
 
 ## GitHub Actions
 Para implementar la integración continua en el proyecto, se ha utilizado GitHub Actions, la herramienta nativa de la plataforma GitHub donde se aloja el repositorio. GitHub Actions permite ejecutar automáticamente ciertas acciones en respuesta a actualizaciones y commits realizados en el código, aprovechando su integración directa con el entorno de GitHub.
+
+En este caso se configurará el archivo **"compile.yml"** para que, cada vez que se haga un commit a la ramma **develop**, se compile el proyecto para que comprobar que no da errores.
