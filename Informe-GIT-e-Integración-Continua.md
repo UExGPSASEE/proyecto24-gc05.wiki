@@ -31,7 +31,7 @@ El ultimo pasó del flujo será usar **merge** para pasar todo a la rama **main*
 
 ![imagen](https://github.com/user-attachments/assets/38a7cb68-d1df-410c-8237-da93a0ff4c19)
 
-![imagen](https://github.com/user-attachments/assets/0ce5656f-f8ab-428e-8edf-e20dc98ae6a4)
+![imagen](https://github.com/user-attachments/assets/bc74d4a7-1c8e-444d-9c2c-a0c701f34192)
 
 ![imagen](https://github.com/user-attachments/assets/1abc8bec-469e-4e15-b733-02dbfb29dcf1)
 
