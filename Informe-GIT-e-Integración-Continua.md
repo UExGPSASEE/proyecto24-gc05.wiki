@@ -29,7 +29,7 @@ Se repite el proceso realizado con la primera **HU** hasta implementar todas y f
 
 El ultimo pasó del flujo será usar **merge** para pasar todo a la rama **main**.
 
-![imagen](https://github.com/user-attachments/assets/e9332873-c900-4101-b315-fd4c6decf64f)
+![imagen](https://github.com/user-attachments/assets/38a7cb68-d1df-410c-8237-da93a0ff4c19)
 
 ![imagen](https://github.com/user-attachments/assets/4dcdb1ec-2457-495f-8f96-ba3f36d465bb)
 
