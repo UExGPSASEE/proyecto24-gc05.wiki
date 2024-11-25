@@ -1,16 +1,16 @@
 ---
 
 **Proyecto**  
-Gestión de Proyectos Software & Arquitecturas Software para Entornos Empresariales - Grupo GD05
+Gestión de Proyectos Software & Arquitecturas Software para Entornos Empresariales - Grupo GC05
 
 **Integrantes del Grupo:**  
-- **Alejandor Barrena Millan**  
+- **Alejandro Barrena Millán**  
   Email: [Abarrenaq@alumnos.unex.es](mailto:Abarrenaq@alumnos.unex.es)
 - **Pedro Moreno Calderón**  
   Email: [pmorenoj@alumnos.unex.es](mailto:pmorenoj@alumnos.unex.es)
-- **Raul Martin-Romo Sánchez**  
+- **Raúl Martín-Romo Sánchez**  
   Email: [rmartinrw@alumnos.unex.es](mailto:rmartinrw@alumnos.unex.es)
-- **Pablo Natera Muñoz**  
+- **Pablo Natoa Muñoz**  
   Email: [pnateram@alumnos.unex.es](mailto:pnateram@alumnos.unex.es)
 
 **Programa Académico:**  
@@ -19,4 +19,4 @@ Curso 2024/2025
 Escuela Politécnica  
 Universidad de Extremadura  
 
-© 2023 Proyecto "Streamex" de Gestión de Proyectos Software & Arquitecturas Software para Entornos Empresariales - Grupo GD06
+© 2024 Proyecto "Streamex" de Gestión de Proyectos Software & Arquitecturas Software para Entornos Empresariales - Grupo GC05
