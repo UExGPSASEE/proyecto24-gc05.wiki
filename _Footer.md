@@ -5,7 +5,7 @@ Gestión de Proyectos Software & Arquitecturas Software para Entornos Empresaria
 
 **Integrantes del Grupo:**  
 - **Alejandro Barrena Millán**  
-  Email: [Abarrenaq@alumnos.unex.es](mailto:Abarrenaq@alumnos.unex.es)
+  Email: [abarrenaq@alumnos.unex.es](mailto:abarrenaq@alumnos.unex.es)
 - **Pedro Moreno Calderón**  
   Email: [pmorenoj@alumnos.unex.es](mailto:pmorenoj@alumnos.unex.es)
 - **Raúl Martín-Romo Sánchez**  
