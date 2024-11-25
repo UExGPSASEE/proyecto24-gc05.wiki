@@ -33,7 +33,7 @@ El ultimo pasó del flujo será usar **merge** para pasar todo a la rama **main*
 
 ![imagen](https://github.com/user-attachments/assets/4dcdb1ec-2457-495f-8f96-ba3f36d465bb)
 
-![imagen](https://github.com/user-attachments/assets/63faf407-5006-4a41-bf36-e98f89a40345)
+![imagen](https://github.com/user-attachments/assets/1abc8bec-469e-4e15-b733-02dbfb29dcf1)
 
 ## Integración con Jira
 Todo este flijo de trabajo en el repsositorio de GitHub es posible intergrarlo con Jira para poder tener ahi tmb la gestion de los commits
